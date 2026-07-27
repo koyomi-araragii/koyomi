@@ -1,0 +1,21 @@
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+*.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+
+# Build / temp
+bin/
+obj/
+*.exe
+*.dll
+*.log
+*.tmp
+node_modules/
